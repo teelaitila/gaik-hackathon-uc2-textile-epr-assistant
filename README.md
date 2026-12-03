@@ -15,9 +15,11 @@ On the hackathon dataset (fictional retailer Nordvik Living Oy, 40 products) one
 | Fee estimate, Finland | 14,995.92 EUR |
 | Fee estimate, Estonia | 2,024.27 EUR |
 
-**Live demo:** https://gaik-uc2-textile-epr.tumppi-laitila.workers.dev (the review report from the run below, as a static page).
+**Live demo:** https://gaik-uc2-textile-epr.tumppi-laitila.workers.dev
 
-The same report is in the repo as `output/review_report.html`. Everything in `output/` is committed as sample output.
+The demo is an interactive review screen. It shows the fee from the raw ERP data next to the fee from the reconciled records, lets a reviewer answer the open questions (fees recalculate at once, decisions export as `review_decisions.csv` for the pipeline), and shows the supplier spec page and care-label photo behind each value. It is a static page built from this repo's results: it never calls an LLM, and decisions stay in the visitor's browser.
+
+A plain, non-interactive version of the same results is in `output/review_report.html`.
 
 ## Use case specification (GenAI Product Canvas)
 
@@ -93,7 +95,9 @@ Examples from the dataset:
 uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -e ".[dev]"
 .venv/bin/python -m pytest          # 30 tests, no API key needed
-.venv/bin/python -m epr_assistant   # writes output/, uses cache/
+.venv/bin/python -m epr_assistant   # writes output/ and demo/data.js, uses cache/
+node tests/check_demo_parity.js     # browser fee engine gives the same 80 fees as Python
+python3 -m http.server 8765 --directory demo   # open http://localhost:8765
 ```
 
 To extract again from scratch, copy `.env.example` to `.env`, add an `OPENAI_API_KEY`, and delete `cache/`.
@@ -121,7 +125,9 @@ src/epr_assistant/
   fees.py                fee calculation from the rules file
   report.py              JSON, CSV, review queue, declaration summaries, HTML
   __main__.py            the pipeline
-tests/                   unit tests for normalisation, fees and reconciliation
+  demo.py                builds data and evidence images for demo/
+demo/                    interactive review demo (static: index.html, app.js, engine.js, data.js, evidence/)
+tests/                   unit tests; check_demo_parity.js compares browser fees with Python
 review/                  human review decisions
 cache/                   cached LLM results (66 calls)
 output/                  sample outputs from the committed cache
@@ -132,7 +138,8 @@ output/                  sample outputs from the committed cache
 **Works end to end:** extraction from all 40 spec pages and 26 photos, reconciliation, review decisions, fee calculation for both countries, packaging fees, declaration summaries, HTML report.
 
 **Simulated or simplified:**
-- Human review is a CSV file, not a user interface.
+- Human review in the pipeline is a CSV file. The demo has a review screen, but it keeps decisions in the browser and exports that CSV; it does not write back to the pipeline or an ERP.
+- The "ERP data at face value" figure in the demo applies the fee rules to the ERP export with no corrections. Most of its 380,412 EUR for Finland comes from two unit errors; it illustrates the data problem and is not a forecast of what a retailer would pay.
 - The declaration summary is a draft document, not a filing in an authority's format.
 - The fee rules are the fictional hackathon rules.
 

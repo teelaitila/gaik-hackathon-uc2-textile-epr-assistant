@@ -40,6 +40,10 @@ def main(argv: list[str] | None = None) -> int:
         (out / f"declaration_summary_{country}.md").write_text(declaration_summary(records, country, rules), encoding="utf-8")
     write_html(records, out / "review_report.html", {"model": config.MODEL, "gaik_version": version("gaik")})
 
+    from .demo import build_demo
+
+    build_demo(records, specs, labels)
+
     review = sum(r["needs_review"] for r in records)
     print(f"{len(records)} products · {len(specs)} spec pages · {len(labels)} care labels · {review} need review", file=sys.stderr)
     print(f"outputs written to {out}", file=sys.stderr)

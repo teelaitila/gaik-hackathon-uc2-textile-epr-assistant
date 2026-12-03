@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textile EPR compliance assistant – interactive demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Textile EPR compliance assistant</h1>
+    <p>Nordvik Living Oy (fictional) · sales year 2027 · fictional FI / EE fee rules · built with the GAIK toolkit</p>
+  </div>
+  <div class="controls">
+    <div class="seg" id="country" role="group" aria-label="Country">
+      <button data-c="FI" class="on">Finland</button><button data-c="EE">Estonia</button><button data-c="BOTH">Both</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-label="Before and after">
+    <div class="hero-text">
+      <h2>What cleaning the data changes</h2>
+      <p class="muted">The same fee rules, applied to the ERP export as it is and to the reconciled product records.</p>
+    </div>
+    <div class="compare">
+      <div class="bar-row"><span class="bar-label">ERP data at face value</span><div class="bar-track"><div class="bar before" id="bar-before"></div></div><b id="fee-before"></b></div>
+      <div class="bar-row"><span class="bar-label">After reconciliation</span><div class="bar-track"><div class="bar after" id="bar-after"></div></div><b id="fee-after"></b></div>
+    </div>
+    <ul class="drivers" id="drivers"></ul>
+  </section>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="review-strip">
+    <div class="progress-wrap">
+      <div class="progress-head"><b id="review-count"></b><span class="muted" id="review-note"></span></div>
+      <div class="progress"><div id="progress-bar"></div></div>
+    </div>
+    <div class="strip-actions">
+      <button id="export" class="btn">Export decisions (CSV)</button>
+      <button id="reset" class="btn ghost">Reset review</button>
+    </div>
+  </section>
+
+  <section class="list-head">
+    <div class="filters" id="filters">
+      <button data-f="all" class="on">All</button><button data-f="review">Needs review</button><button data-f="issues">Auto-resolved issues</button><button data-f="out">Out of scope</button>
+    </div>
+    <input id="search" type="search" placeholder="Search SKU or product" aria-label="Search">
+  </section>
+  <div class="legend muted"><span class="dot high"></span>high <span class="dot medium"></span>medium <span class="dot low"></span>low confidence · click a product for sources, evidence and the fee calculation</div>
+
+  <div class="thead row"><span>SKU</span><span>Product</span><span>EPR scope</span><span>Fibre composition</span><span class="num">Weight</span><span class="num">ERP face value €</span><span class="num">Reconciled €</span></div>
+  <div id="list"></div>
+</main>
+
+<div id="lightbox" hidden><img alt=""></div>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

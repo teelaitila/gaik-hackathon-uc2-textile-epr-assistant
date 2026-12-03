@@ -344,6 +344,43 @@ def resolve_fibres(erp: dict, web: dict, spec: dict | None, label: dict | None, 
     return {"value": best.fibres, "display": format_composition(best.fibres), "confidence": confidence, "sources": sources, "notes": notes, "flags": flags, "issues": issues}
 
 
+# ---------------------------------------------------------------- raw ERP baseline
+
+ERP_GROUP_CATEGORY = {"APPAREL": "clothing", "Vaatteet": "clothing", "Kengät": "footwear", "Kodintekstiilit": "home_textile"}
+
+
+def erp_baseline(erp: dict, cn_ref: dict, rules: dict, units: dict[str, int]) -> dict:
+    """The fee a retailer would get from the ERP export taken at face value.
+
+    No unit fixes, no pack multiplication, no other sources, 'standard' durability.
+    Used only to show what the reconciliation changes; it is not a fee estimate.
+    """
+    from .normalize import _UNIT_FACTOR, to_float
+
+    code = cn_digits(erp.get("customs_code"))
+    if code:
+        scope = scope_for(code, cn_ref, rules)
+    else:
+        category = ERP_GROUP_CATEGORY.get(erp.get("product_group", ""))
+        scope = {"FI": bool(category), "EE": bool(category), "category": category}
+    weight_g = None
+    unit = (erp.get("weight_unit") or "").strip().lower()
+    if (erp.get("net_weight") or "").strip() and unit in _UNIT_FACTOR:
+        weight_g = to_float(erp["net_weight"]) * _UNIT_FACTOR[unit]
+    comp = parse_composition(erp.get("material_text"))
+    out: dict[str, dict] = {}
+    for country in ("FI", "EE"):
+        if not scope[country]:
+            out[country] = {"status": "out_of_scope", "total_eur": 0.0}
+        elif weight_g is None or comp is None:
+            missing = " and ".join(n for n, v in (("weight", weight_g), ("material", comp)) if v is None)
+            out[country] = {"status": "blocked", "reason": f"ERP has no {missing}"}
+        else:
+            calc = item_fee(rules[country], scope["category"], weight_g, comp.fibres, "standard")
+            out[country] = {"status": "calculated", "fee_per_item_eur": calc["fee_per_item_eur"], "total_eur": total_fee(calc["fee_per_item_eur"], units[country])}
+    return out
+
+
 # ---------------------------------------------------------------- product record
 
 
@@ -409,10 +446,15 @@ def build_record(erp: dict, web: dict, spec: dict | None, label: dict | None, cn
         "product_name": web.get("title") or erp["product_name"],
         "erp_name": erp["product_name"],
         "supplier": f"{erp['supplier_id']} {erp['supplier_name']}",
+        "evidence": {
+            "spec": {"file": spec["file"], "page": spec["page"]} if spec else None,
+            "label": label["file"] if label else None,
+        },
         "units_sold_2027": units,
         **fields,
         "durability": durability_field,
         "fees": fees,
+        "erp_baseline": erp_baseline(erp, cn_ref, rules, units),
         "packaging": packaging,
         "review_flags": review_flags,
         "data_quality_issues": issues,

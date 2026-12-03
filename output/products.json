@@ -4,6 +4,13 @@
     "product_name": "Basic crew T-shirt, white, M",
     "erp_name": "Perus T-paita, valkoinen, M",
     "supplier": "SUP07 Dhaka Northstar Apparels Ltd.",
+    "evidence": {
+      "spec": {
+        "file": "SUP07_Dhaka_spec_batch.pdf",
+        "page": 1
+      },
+      "label": "label_NL-1001_9166.jpg"
+    },
     "units_sold_2027": {
       "FI": 2644,
       "EE": 257
@@ -161,6 +168,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0475,
+        "total_eur": 125.59
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.046,
+        "total_eur": 11.82
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 11.0,
@@ -215,6 +234,13 @@
     "product_name": "Basic crew T-shirt, black, L",
     "erp_name": "Basic crew T-shirt, black, L",
     "supplier": "SUP07 Dhaka Northstar Apparels Ltd.",
+    "evidence": {
+      "spec": {
+        "file": "SUP07_Dhaka_spec_batch.pdf",
+        "page": 2
+      },
+      "label": "label_NL-1002_6540.jpg"
+    },
     "units_sold_2027": {
       "FI": 4290,
       "EE": 380
@@ -365,6 +391,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 51.264,
+        "total_eur": 219922.56
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 47.4924,
+        "total_eur": 18047.11
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 8.0,
@@ -424,6 +462,13 @@
     "product_name": "Stretch T-shirt, women, S",
     "erp_name": "Stretch T-paita, naisten, S",
     "supplier": "SUP07 Dhaka Northstar Apparels Ltd.",
+    "evidence": {
+      "spec": {
+        "file": "SUP07_Dhaka_spec_batch.pdf",
+        "page": 3
+      },
+      "label": "label_NL-1003_8786.jpg"
+    },
     "units_sold_2027": {
       "FI": 2728,
       "EE": 389
@@ -569,6 +614,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0409,
+        "total_eur": 111.58
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0399,
+        "total_eur": 15.52
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 11.0,
@@ -628,6 +685,13 @@
     "product_name": "Merino base layer top, M",
     "erp_name": "Merinovilla aluskerrasto, paita, M",
     "supplier": "SUP01 Baltic Knit OÜ",
+    "evidence": {
+      "spec": {
+        "file": "SUP01_Baltic_spec_batch.pdf",
+        "page": 1
+      },
+      "label": null
+    },
     "units_sold_2027": {
       "FI": 1567,
       "EE": 332
@@ -759,6 +823,16 @@
         "confidence": "medium"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "blocked",
+        "reason": "ERP has no weight"
+      },
+      "EE": {
+        "status": "blocked",
+        "reason": "ERP has no weight"
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 11.0,
@@ -813,6 +887,13 @@
     "product_name": "Recycled polyester running shirt, L",
     "erp_name": "Recycled polyester running shirt, L",
     "supplier": "SUP03 Ningbo Evergreen Garments Co., Ltd.",
+    "evidence": {
+      "spec": {
+        "file": "SUP03_Ningbo_spec_batch.pdf",
+        "page": 1
+      },
+      "label": "label_NL-1005_4938.jpg"
+    },
     "units_sold_2027": {
       "FI": 1609,
       "EE": 456
@@ -970,6 +1051,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0348,
+        "total_eur": 55.99
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0343,
+        "total_eur": 15.64
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 11.0,
@@ -1024,6 +1117,13 @@
     "product_name": "Hoodie, organic cotton, M",
     "erp_name": "Hoodie, organic cotton, M",
     "supplier": "SUP07 Dhaka Northstar Apparels Ltd.",
+    "evidence": {
+      "spec": {
+        "file": "SUP07_Dhaka_spec_batch.pdf",
+        "page": 4
+      },
+      "label": "label_NL-1006_8189.jpg"
+    },
     "units_sold_2027": {
       "FI": 3771,
       "EE": 165
@@ -1175,6 +1275,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1724,
+        "total_eur": 650.12
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1582,
+        "total_eur": 26.1
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 6.0,
@@ -1234,6 +1346,13 @@
     "product_name": "Slim-fit jeans, men, 32/32",
     "erp_name": "Slim-fit jeans, men, 32/32",
     "supplier": "SUP02 Anatolia Denim Tekstil A.Ş.",
+    "evidence": {
+      "spec": {
+        "file": "SUP02_Anatolia_spec_batch.pdf",
+        "page": 1
+      },
+      "label": null
+    },
     "units_sold_2027": {
       "FI": 4200,
       "EE": 512
@@ -1385,6 +1504,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1843,
+        "total_eur": 774.06
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1728,
+        "total_eur": 88.47
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 14.0,
@@ -1439,6 +1570,13 @@
     "product_name": "Mom jeans, women, 38",
     "erp_name": "Mom jeans, women, 38",
     "supplier": "SUP02 Anatolia Denim Tekstil A.Ş.",
+    "evidence": {
+      "spec": {
+        "file": "SUP02_Anatolia_spec_batch.pdf",
+        "page": 2
+      },
+      "label": "label_NL-1008_6202.jpg"
+    },
     "units_sold_2027": {
       "FI": 4687,
       "EE": 741
@@ -1597,6 +1735,18 @@
         "confidence": "medium"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.2074,
+        "total_eur": 972.08
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1941,
+        "total_eur": 143.83
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 8.0,
@@ -1656,6 +1806,13 @@
     "product_name": "Chino trousers, men, 50",
     "erp_name": "Chino trousers, men, 50",
     "supplier": "SUP02 Anatolia Denim Tekstil A.Ş.",
+    "evidence": {
+      "spec": {
+        "file": "SUP02_Anatolia_spec_batch.pdf",
+        "page": 3
+      },
+      "label": "label_NL-1009_3602.jpg"
+    },
     "units_sold_2027": {
       "FI": 2316,
       "EE": 791
@@ -1807,6 +1964,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1382,
+        "total_eur": 320.07
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1301,
+        "total_eur": 102.91
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 6.0,
@@ -1861,6 +2030,13 @@
     "product_name": "Padded winter jacket, men, L",
     "erp_name": "Toppatakki, miesten, L",
     "supplier": "SUP03 Ningbo Evergreen Garments Co., Ltd.",
+    "evidence": {
+      "spec": {
+        "file": "SUP03_Ningbo_spec_batch.pdf",
+        "page": 2
+      },
+      "label": "label_NL-1010_5060.jpg"
+    },
     "units_sold_2027": {
       "FI": 4125,
       "EE": 524
@@ -2014,6 +2190,18 @@
         "confidence": "low"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.3888,
+        "total_eur": 1603.8
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.3622,
+        "total_eur": 189.79
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 38.0,
@@ -2073,6 +2261,13 @@
     "product_name": "Rain jacket, unisex, M",
     "erp_name": "Rain jacket, unisex, M",
     "supplier": "SUP03 Ningbo Evergreen Garments Co., Ltd.",
+    "evidence": {
+      "spec": {
+        "file": "SUP03_Ningbo_spec_batch.pdf",
+        "page": 3
+      },
+      "label": null
+    },
     "units_sold_2027": {
       "FI": 1687,
       "EE": 762
@@ -2204,6 +2399,18 @@
         "confidence": "medium"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1181,
+        "total_eur": 199.23
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1114,
+        "total_eur": 84.89
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 8.0,
@@ -2258,6 +2465,13 @@
     "product_name": "Knitted wool sweater, women, M",
     "erp_name": "Knitted wool sweater, women, M",
     "supplier": "SUP01 Baltic Knit OÜ",
+    "evidence": {
+      "spec": {
+        "file": "SUP01_Baltic_spec_batch.pdf",
+        "page": 2
+      },
+      "label": "label_NL-1012_1842.jpg"
+    },
     "units_sold_2027": {
       "FI": 990,
       "EE": 772
@@ -2403,6 +2617,16 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "blocked",
+        "reason": "ERP has no material"
+      },
+      "EE": {
+        "status": "blocked",
+        "reason": "ERP has no material"
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 6.0,
@@ -2457,6 +2681,13 @@
     "product_name": "Summer dress, viscose, 36",
     "erp_name": "Summer dress, viscose, 36",
     "supplier": "SUP05 Porto Casa Têxteis Lda.",
+    "evidence": {
+      "spec": {
+        "file": "SUP05_Porto_spec_batch.pdf",
+        "page": 1
+      },
+      "label": "label_NL-1013_8836.jpg"
+    },
     "units_sold_2027": {
       "FI": 614,
       "EE": 433
@@ -2607,6 +2838,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0662,
+        "total_eur": 40.65
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0634,
+        "total_eur": 27.45
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 14.0,
@@ -2661,6 +2904,13 @@
     "product_name": "Linen shirt, men, L",
     "erp_name": "Pellavapaita, miesten, L",
     "supplier": "SUP04 Tampereen Pellava Oy",
+    "evidence": {
+      "spec": {
+        "file": "SUP04_Tampereen_spec_batch.pdf",
+        "page": 1
+      },
+      "label": "label_NL-1014_8314.jpg"
+    },
     "units_sold_2027": {
       "FI": 312,
       "EE": 84
@@ -2812,6 +3062,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0749,
+        "total_eur": 23.37
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0714,
+        "total_eur": 6.0
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 8.0,
@@ -2866,6 +3128,13 @@
     "product_name": "Children's fleece jacket, 122 cm",
     "erp_name": "Lasten fleecetakki, 122 cm",
     "supplier": "SUP03 Ningbo Evergreen Garments Co., Ltd.",
+    "evidence": {
+      "spec": {
+        "file": "SUP03_Ningbo_spec_batch.pdf",
+        "page": 4
+      },
+      "label": null
+    },
     "units_sold_2027": {
       "FI": 1407,
       "EE": 752
@@ -2970,6 +3239,16 @@
         "units": 752
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "blocked",
+        "reason": "ERP has no weight"
+      },
+      "EE": {
+        "status": "blocked",
+        "reason": "ERP has no weight"
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 11.0,
@@ -3029,6 +3308,13 @@
     "product_name": "Cotton socks 5-pack, 40-46",
     "erp_name": "Cotton socks 5-pack, 40-46",
     "supplier": "SUP01 Baltic Knit OÜ",
+    "evidence": {
+      "spec": {
+        "file": "SUP01_Baltic_spec_batch.pdf",
+        "page": 3
+      },
+      "label": null
+    },
     "units_sold_2027": {
       "FI": 2150,
       "EE": 155
@@ -3170,6 +3456,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0166,
+        "total_eur": 35.69
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0171,
+        "total_eur": 2.65
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 8.0,
@@ -3224,6 +3522,13 @@
     "product_name": "Beanie, knitted, one size",
     "erp_name": "Pipo, neulottu, one size",
     "supplier": "SUP01 Baltic Knit OÜ",
+    "evidence": {
+      "spec": {
+        "file": "SUP01_Baltic_spec_batch.pdf",
+        "page": 4
+      },
+      "label": "label_NL-1017_9954.jpg"
+    },
     "units_sold_2027": {
       "FI": 372,
       "EE": 315
@@ -3374,6 +3679,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0245,
+        "total_eur": 9.11
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0247,
+        "total_eur": 7.78
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 11.0,
@@ -3428,6 +3745,13 @@
     "product_name": "Leather belt, brown, 95 cm",
     "erp_name": "Leather belt, brown, 95 cm",
     "supplier": "SUP06 Weberei Allgäu GmbH",
+    "evidence": {
+      "spec": {
+        "file": "SUP06_Weberei_spec_batch.pdf",
+        "page": 1
+      },
+      "label": null
+    },
     "units_sold_2027": {
       "FI": 1377,
       "EE": 484
@@ -3549,6 +3873,16 @@
         "total_eur": 0.0
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "out_of_scope",
+        "total_eur": 0.0
+      },
+      "EE": {
+        "status": "out_of_scope",
+        "total_eur": 0.0
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 6.0,
@@ -3603,6 +3937,13 @@
     "product_name": "Canvas tote bag",
     "erp_name": "Kangaskassi",
     "supplier": "SUP07 Dhaka Northstar Apparels Ltd.",
+    "evidence": {
+      "spec": {
+        "file": "SUP07_Dhaka_spec_batch.pdf",
+        "page": 5
+      },
+      "label": null
+    },
     "units_sold_2027": {
       "FI": 1164,
       "EE": 530
@@ -3718,6 +4059,16 @@
         "total_eur": 0.0
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "out_of_scope",
+        "total_eur": 0.0
+      },
+      "EE": {
+        "status": "out_of_scope",
+        "total_eur": 0.0
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 14.0,
@@ -3772,6 +4123,13 @@
     "product_name": "Running shoes, textile upper, 42",
     "erp_name": "Running shoes, textile upper, 42",
     "supplier": "SUP08 Hanoi Stepwell Footwear JSC",
+    "evidence": {
+      "spec": {
+        "file": "SUP08_Hanoi_spec_batch.pdf",
+        "page": 1
+      },
+      "label": "label_NL-1020_4044.jpg"
+    },
     "units_sold_2027": {
       "FI": 3558,
       "EE": 668
@@ -3924,6 +4282,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.3001,
+        "total_eur": 1067.76
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.2765,
+        "total_eur": 184.7
+      }
+    },
     "packaging": {
       "per_item_g": {
         "paper_cardboard": 210.0,
@@ -3978,6 +4348,13 @@
     "product_name": "Leather ankle boots, women, 38",
     "erp_name": "Nahkanilkkurit, naisten, 38",
     "supplier": "SUP08 Hanoi Stepwell Footwear JSC",
+    "evidence": {
+      "spec": {
+        "file": "SUP08_Hanoi_spec_batch.pdf",
+        "page": 2
+      },
+      "label": "label_NL-1021_1997.jpg"
+    },
     "units_sold_2027": {
       "FI": 2017,
       "EE": 520
@@ -4125,6 +4502,18 @@
         "confidence": "medium"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.2009,
+        "total_eur": 405.22
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1784,
+        "total_eur": 92.77
+      }
+    },
     "packaging": {
       "per_item_g": {
         "paper_cardboard": 210.0,
@@ -4184,6 +4573,13 @@
     "product_name": "Felt slippers, 40",
     "erp_name": "Felt slippers, 40",
     "supplier": "SUP01 Baltic Knit OÜ",
+    "evidence": {
+      "spec": {
+        "file": "SUP01_Baltic_spec_batch.pdf",
+        "page": 5
+      },
+      "label": "label_NL-1022_6650.jpg"
+    },
     "units_sold_2027": {
       "FI": 1989,
       "EE": 639
@@ -4329,6 +4725,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1312,
+        "total_eur": 260.96
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1172,
+        "total_eur": 74.89
+      }
+    },
     "packaging": {
       "per_item_g": {
         "paper_cardboard": 210.0,
@@ -4383,6 +4791,13 @@
     "product_name": "Rubber rain boots, kids 30",
     "erp_name": "Rubber rain boots, kids 30",
     "supplier": "SUP08 Hanoi Stepwell Footwear JSC",
+    "evidence": {
+      "spec": {
+        "file": "SUP08_Hanoi_spec_batch.pdf",
+        "page": 3
+      },
+      "label": "label_NL-1023_1921.jpg"
+    },
     "units_sold_2027": {
       "FI": 1357,
       "EE": 36
@@ -4535,6 +4950,18 @@
         "confidence": "medium"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.2657,
+        "total_eur": 360.55
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.2405,
+        "total_eur": 8.66
+      }
+    },
     "packaging": {
       "per_item_g": {
         "paper_cardboard": 210.0,
@@ -4594,6 +5021,13 @@
     "product_name": "Duvet cover set 150x210, cotton satin",
     "erp_name": "Pussilakanasetti 150x210, puuvillasatiini",
     "supplier": "SUP05 Porto Casa Têxteis Lda.",
+    "evidence": {
+      "spec": {
+        "file": "SUP05_Porto_spec_batch.pdf",
+        "page": 2
+      },
+      "label": "label_NL-1024_5876.jpg"
+    },
     "units_sold_2027": {
       "FI": 282,
       "EE": 186
@@ -4751,6 +5185,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.2722,
+        "total_eur": 76.76
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.2596,
+        "total_eur": 48.29
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 38.0,
@@ -4805,6 +5251,13 @@
     "product_name": "Duvet cover set 150x210, printed linen",
     "erp_name": "Pussilakanasetti 150x210, kuosi, pellava",
     "supplier": "SUP04 Tampereen Pellava Oy",
+    "evidence": {
+      "spec": {
+        "file": "SUP04_Tampereen_spec_batch.pdf",
+        "page": 2
+      },
+      "label": null
+    },
     "units_sold_2027": {
       "FI": 3838,
       "EE": 317
@@ -4955,6 +5408,16 @@
         "confidence": "medium"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "blocked",
+        "reason": "ERP has no weight"
+      },
+      "EE": {
+        "status": "blocked",
+        "reason": "ERP has no weight"
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 38.0,
@@ -5009,6 +5472,13 @@
     "product_name": "Fitted sheet 160x200, jersey",
     "erp_name": "Muotoonommeltu lakana 160x200, trikoo",
     "supplier": "SUP05 Porto Casa Têxteis Lda.",
+    "evidence": {
+      "spec": {
+        "file": "SUP05_Porto_spec_batch.pdf",
+        "page": 3
+      },
+      "label": "label_NL-1026_7135.jpg"
+    },
     "units_sold_2027": {
       "FI": 3606,
       "EE": 523
@@ -5154,6 +5624,16 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "blocked",
+        "reason": "ERP has no material"
+      },
+      "EE": {
+        "status": "blocked",
+        "reason": "ERP has no material"
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 14.0,
@@ -5208,6 +5688,13 @@
     "product_name": "Bath towel 70x140, terry",
     "erp_name": "Bath towel 70x140, terry",
     "supplier": "SUP05 Porto Casa Têxteis Lda.",
+    "evidence": {
+      "spec": {
+        "file": "SUP05_Porto_spec_batch.pdf",
+        "page": 4
+      },
+      "label": null
+    },
     "units_sold_2027": {
       "FI": 888,
       "EE": 679
@@ -5347,6 +5834,16 @@
         "confidence": "low"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "blocked",
+        "reason": "ERP has no weight"
+      },
+      "EE": {
+        "status": "blocked",
+        "reason": "ERP has no weight"
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 8.0,
@@ -5406,6 +5903,13 @@
     "product_name": "Hand towel 50x70, terry",
     "erp_name": "Käsipyyhe 50x70, frotee",
     "supplier": "SUP05 Porto Casa Têxteis Lda.",
+    "evidence": {
+      "spec": {
+        "file": "SUP05_Porto_spec_batch.pdf",
+        "page": 5
+      },
+      "label": null
+    },
     "units_sold_2027": {
       "FI": 3169,
       "EE": 315
@@ -5550,6 +6054,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0462,
+        "total_eur": 146.41
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0457,
+        "total_eur": 14.4
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 8.0,
@@ -5604,6 +6120,13 @@
     "product_name": "Kitchen towel 2-pack, linen-cotton",
     "erp_name": "Keittiöpyyhe 2 kpl, puolipellava",
     "supplier": "SUP04 Tampereen Pellava Oy",
+    "evidence": {
+      "spec": {
+        "file": "SUP04_Tampereen_spec_batch.pdf",
+        "page": 3
+      },
+      "label": "label_NL-1029_5810.jpg"
+    },
     "units_sold_2027": {
       "FI": 248,
       "EE": 831
@@ -5757,6 +6280,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0378,
+        "total_eur": 9.37
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.037,
+        "total_eur": 30.75
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 11.0,
@@ -5811,6 +6346,13 @@
     "product_name": "Blackout curtain 140x250, 1 pc",
     "erp_name": "Pimennysverho 140x250, 1 kpl",
     "supplier": "SUP06 Weberei Allgäu GmbH",
+    "evidence": {
+      "spec": {
+        "file": "SUP06_Weberei_spec_batch.pdf",
+        "page": 2
+      },
+      "label": "label_NL-1030_3263.jpg"
+    },
     "units_sold_2027": {
       "FI": 724,
       "EE": 5
@@ -5962,6 +6504,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.2552,
+        "total_eur": 184.76
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.2435,
+        "total_eur": 1.22
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 38.0,
@@ -6016,6 +6570,13 @@
     "product_name": "Sheer curtain 2-pack 140x250",
     "erp_name": "Läpikuultava verho 2 kpl 140x250",
     "supplier": "SUP06 Weberei Allgäu GmbH",
+    "evidence": {
+      "spec": {
+        "file": "SUP06_Weberei_spec_batch.pdf",
+        "page": 3
+      },
+      "label": "label_NL-1031_8847.jpg"
+    },
     "units_sold_2027": {
       "FI": 1695,
       "EE": 118
@@ -6162,6 +6723,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0875,
+        "total_eur": 148.31
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0848,
+        "total_eur": 10.01
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 14.0,
@@ -6216,6 +6789,13 @@
     "product_name": "Wool blanket 130x170",
     "erp_name": "Villahuopa 130x170",
     "supplier": "SUP06 Weberei Allgäu GmbH",
+    "evidence": {
+      "spec": {
+        "file": "SUP06_Weberei_spec_DE.pdf",
+        "page": 1
+      },
+      "label": "label_NL-1032_4576.jpg"
+    },
     "units_sold_2027": {
       "FI": 3356,
       "EE": 124
@@ -6367,6 +6947,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.324,
+        "total_eur": 1087.34
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.302,
+        "total_eur": 37.45
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 38.0,
@@ -6421,6 +7013,13 @@
     "product_name": "Fleece throw 130x170",
     "erp_name": "Fleecehuopa 130x170",
     "supplier": "SUP03 Ningbo Evergreen Garments Co., Ltd.",
+    "evidence": {
+      "spec": {
+        "file": "SUP03_Ningbo_spec_batch.pdf",
+        "page": 5
+      },
+      "label": null
+    },
     "units_sold_2027": {
       "FI": 1856,
       "EE": 709
@@ -6564,6 +7163,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1677,
+        "total_eur": 311.25
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1607,
+        "total_eur": 113.94
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 14.0,
@@ -6618,6 +7229,13 @@
     "product_name": "Cushion cover 50x50, velvet",
     "erp_name": "Cushion cover 50x50, velvet",
     "supplier": "SUP03 Ningbo Evergreen Garments Co., Ltd.",
+    "evidence": {
+      "spec": {
+        "file": "SUP03_Ningbo_spec_batch.pdf",
+        "page": 6
+      },
+      "label": "label_NL-1034_8962.jpg"
+    },
     "units_sold_2027": {
       "FI": 4199,
       "EE": 297
@@ -6768,6 +7386,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 35.235,
+        "total_eur": 147951.77
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 33.352,
+        "total_eur": 9905.54
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 14.0,
@@ -6827,6 +7457,13 @@
     "product_name": "Tablecloth 145x250, cotton",
     "erp_name": "Tablecloth 145x250, cotton",
     "supplier": "SUP04 Tampereen Pellava Oy",
+    "evidence": {
+      "spec": {
+        "file": "SUP04_Tampereen_spec_batch.pdf",
+        "page": 4
+      },
+      "label": null
+    },
     "units_sold_2027": {
       "FI": 4032,
       "EE": 736
@@ -6977,6 +7614,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1264,
+        "total_eur": 509.64
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.1216,
+        "total_eur": 89.5
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 11.0,
@@ -7031,6 +7680,13 @@
     "product_name": "Rag rug 70x200",
     "erp_name": "Rag rug 70x200",
     "supplier": "SUP04 Tampereen Pellava Oy",
+    "evidence": {
+      "spec": {
+        "file": "SUP04_Tampereen_spec_batch.pdf",
+        "page": 5
+      },
+      "label": null
+    },
     "units_sold_2027": {
       "FI": 4124,
       "EE": 610
@@ -7146,6 +7802,16 @@
         "total_eur": 0.0
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "out_of_scope",
+        "total_eur": 0.0
+      },
+      "EE": {
+        "status": "out_of_scope",
+        "total_eur": 0.0
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 38.0,
@@ -7200,6 +7866,13 @@
     "product_name": "Plush toy bear 30 cm",
     "erp_name": "Pehmolelu nalle 30 cm",
     "supplier": "SUP03 Ningbo Evergreen Garments Co., Ltd.",
+    "evidence": {
+      "spec": {
+        "file": "SUP03_Ningbo_spec_batch.pdf",
+        "page": 7
+      },
+      "label": null
+    },
     "units_sold_2027": {
       "FI": 906,
       "EE": 72
@@ -7321,6 +7994,16 @@
         "total_eur": 0.0
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "out_of_scope",
+        "total_eur": 0.0
+      },
+      "EE": {
+        "status": "out_of_scope",
+        "total_eur": 0.0
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 8.0,
@@ -7375,6 +8058,13 @@
     "product_name": "Foam mattress 80x200",
     "erp_name": "Foam mattress 80x200",
     "supplier": "SUP06 Weberei Allgäu GmbH",
+    "evidence": {
+      "spec": {
+        "file": "SUP06_Weberei_spec_batch.pdf",
+        "page": 4
+      },
+      "label": "label_NL-1038_3947.jpg"
+    },
     "units_sold_2027": {
       "FI": 825,
       "EE": 697
@@ -7515,6 +8205,17 @@
         "total_eur": 0.0
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 2.646,
+        "total_eur": 2182.95
+      },
+      "EE": {
+        "status": "out_of_scope",
+        "total_eur": 0.0
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 38.0,
@@ -7569,6 +8270,13 @@
     "product_name": "Work trousers, hi-vis, 52",
     "erp_name": "Huomiotyöhousut, 52",
     "supplier": "SUP02 Anatolia Denim Tekstil A.Ş.",
+    "evidence": {
+      "spec": {
+        "file": "SUP02_Anatolia_spec_batch.pdf",
+        "page": 4
+      },
+      "label": "label_NL-1039_6443.jpg"
+    },
     "units_sold_2027": {
       "FI": 2818,
       "EE": 449
@@ -7717,6 +8425,18 @@
         "confidence": "high"
       }
     },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.287,
+        "total_eur": 808.77
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.2508,
+        "total_eur": 112.61
+      }
+    },
     "packaging": {
       "per_item_g": {
         "plastic_LDPE": 8.0,
@@ -7776,6 +8496,13 @@
     "product_name": "Silk scarf 90x90",
     "erp_name": "Silkkihuivi 90x90",
     "supplier": "SUP03 Ningbo Evergreen Garments Co., Ltd.",
+    "evidence": {
+      "spec": {
+        "file": "SUP03_Ningbo_spec_batch.pdf",
+        "page": 8
+      },
+      "label": "label_NL-1040_2434.jpg"
+    },
     "units_sold_2027": {
       "FI": 3591,
       "EE": 98
@@ -7931,6 +8658,18 @@
         "total_weight_kg": 5.39,
         "total_eur": 1.64,
         "confidence": "high"
+      }
+    },
+    "erp_baseline": {
+      "FI": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0158,
+        "total_eur": 56.74
+      },
+      "EE": {
+        "status": "calculated",
+        "fee_per_item_eur": 0.0167,
+        "total_eur": 1.64
       }
     },
     "packaging": {
