@@ -15,7 +15,9 @@ On the hackathon dataset (fictional retailer Nordvik Living Oy, 40 products) one
 | Fee estimate, Finland | 14,995.92 EUR |
 | Fee estimate, Estonia | 2,024.27 EUR |
 
-Open `output/review_report.html` in a browser to see the result. Everything in `output/` is committed as sample output.
+**Live demo:** https://gaik-uc2-textile-epr.tumppi-laitila.workers.dev (the review report from the run below, as a static page).
+
+The same report is in the repo as `output/review_report.html`. Everything in `output/` is committed as sample output.
 
 ## Use case specification (GenAI Product Canvas)
 
