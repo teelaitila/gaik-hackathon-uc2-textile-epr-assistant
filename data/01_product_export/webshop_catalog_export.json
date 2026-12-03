@@ -1,0 +1,333 @@
+[
+  {
+    "id": "NL-1001",
+    "title": "Basic crew T-shirt, white, M",
+    "description": "Basic crew T-shirt, white, M. Material: 100% cotton.",
+    "attributes": {
+      "care": "40°C",
+      "shipping_weight_g": 205
+    }
+  },
+  {
+    "id": "NL-1002",
+    "title": "Basic crew T-shirt, black, L",
+    "description": "Basic crew T-shirt, black, L. Material: 100% cotton.",
+    "attributes": {
+      "care": "40°C"
+    }
+  },
+  {
+    "id": "NL-1003",
+    "title": "Stretch T-shirt, women, S",
+    "description": "Stretch T-shirt, women, S. Material: 95% cotton, 5% elastane.",
+    "attributes": {
+      "care": "40°C"
+    }
+  },
+  {
+    "id": "NL-1004",
+    "title": "Merino base layer top, M",
+    "description": "Merino base layer top, M. Material: 100% wool.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1005",
+    "title": "Recycled polyester running shirt, L",
+    "description": "Recycled polyester running shirt, L. Material: 100% polyester.",
+    "attributes": {
+      "care": "30°C gentle",
+      "shipping_weight_g": 161
+    }
+  },
+  {
+    "id": "NL-1006",
+    "title": "Hoodie, organic cotton, M",
+    "description": "Hoodie, organic cotton, M. Material: 80% cotton, 20% polyester.",
+    "attributes": {
+      "care": "40°C"
+    }
+  },
+  {
+    "id": "NL-1007",
+    "title": "Slim-fit jeans, men, 32/32",
+    "description": "Slim-fit jeans, men, 32/32. Material: 98% cotton, 2% elastane.",
+    "attributes": {
+      "care": "40°C",
+      "shipping_weight_g": 725
+    }
+  },
+  {
+    "id": "NL-1008",
+    "title": "Mom jeans, women, 38",
+    "description": "Mom jeans, women, 38. Material: 99% cotton, 1% elastane.",
+    "attributes": {
+      "care": "40°C",
+      "shipping_weight_g": 650
+    }
+  },
+  {
+    "id": "NL-1009",
+    "title": "Chino trousers, men, 50",
+    "description": "Chino trousers, men, 50. Material: 97% cotton, 3% elastane.",
+    "attributes": {
+      "care": "40°C"
+    }
+  },
+  {
+    "id": "NL-1010",
+    "title": "Padded winter jacket, men, L",
+    "description": "Padded winter jacket, men, L. Material: 100% polyamide.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1011",
+    "title": "Rain jacket, unisex, M",
+    "description": "Rain jacket, unisex, M. Material: 100% polyester.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1012",
+    "title": "Knitted wool sweater, women, M",
+    "description": "Knitted wool sweater, women, M. Material: 70% wool, 30% polyamide.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1013",
+    "title": "Summer dress, viscose, 36",
+    "description": "Summer dress, viscose, 36. Material: 100% viscose.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1014",
+    "title": "Linen shirt, men, L",
+    "description": "Linen shirt, men, L. Material: 100% linen.",
+    "attributes": {
+      "care": "30°C gentle",
+      "shipping_weight_g": 320
+    }
+  },
+  {
+    "id": "NL-1015",
+    "title": "Children's fleece jacket, 122 cm",
+    "description": "Children's fleece jacket, 122 cm. Material: 100% polyester.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1016",
+    "title": "Cotton socks 5-pack, 40-46",
+    "description": "Cotton socks 5-pack, 40-46. Material: 80% cotton, 18% polyamide, 2% elastane.",
+    "attributes": {
+      "care": "40°C"
+    }
+  },
+  {
+    "id": "NL-1017",
+    "title": "Beanie, knitted, one size",
+    "description": "Beanie, knitted, one size. Material: 100% acrylic.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1018",
+    "title": "Leather belt, brown, 95 cm",
+    "description": "Leather belt, brown, 95 cm. Material: 100% leather.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1019",
+    "title": "Canvas tote bag",
+    "description": "Canvas tote bag. Material: 100% cotton.",
+    "attributes": {
+      "care": "40°C"
+    }
+  },
+  {
+    "id": "NL-1020",
+    "title": "Running shoes, textile upper, 42",
+    "description": "Running shoes, textile upper, 42. Material: 55% polyester, 30% rubber, 15% EVA.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1021",
+    "title": "Leather ankle boots, women, 38",
+    "description": "Leather ankle boots, women, 38. Material: 75% leather, 25% rubber.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1022",
+    "title": "Felt slippers, 40",
+    "description": "Felt slippers, 40. Material: 90% wool, 10% rubber.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1023",
+    "title": "Rubber rain boots, kids 30",
+    "description": "Rubber rain boots, kids 30. Material: 100% rubber.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1024",
+    "title": "Duvet cover set 150x210, cotton satin",
+    "description": "Duvet cover set 150x210, cotton satin. Material: 100% cotton.",
+    "attributes": {
+      "care": "40°C",
+      "shipping_weight_g": 1205
+    }
+  },
+  {
+    "id": "NL-1025",
+    "title": "Duvet cover set 150x210, printed linen",
+    "description": "Duvet cover set 150x210, printed linen. Material: 100% linen.",
+    "attributes": {
+      "care": "30°C gentle",
+      "shipping_weight_g": 1465
+    }
+  },
+  {
+    "id": "NL-1026",
+    "title": "Fitted sheet 160x200, jersey",
+    "description": "Fitted sheet 160x200, jersey. Material: 95% cotton, 5% elastane.",
+    "attributes": {
+      "care": "40°C"
+    }
+  },
+  {
+    "id": "NL-1027",
+    "title": "Bath towel 70x140, terry",
+    "description": "Bath towel 70x140, terry. Material: 100% cotton.",
+    "attributes": {
+      "care": "40°C"
+    }
+  },
+  {
+    "id": "NL-1028",
+    "title": "Hand towel 50x70, terry",
+    "description": "Hand towel 50x70, terry. Material: 100% cotton.",
+    "attributes": {
+      "care": "40°C",
+      "shipping_weight_g": 250
+    }
+  },
+  {
+    "id": "NL-1029",
+    "title": "Kitchen towel 2-pack, linen-cotton",
+    "description": "Kitchen towel 2-pack, linen-cotton. Material: 50% linen, 50% cotton.",
+    "attributes": {
+      "care": "40°C"
+    }
+  },
+  {
+    "id": "NL-1030",
+    "title": "Blackout curtain 140x250, 1 pc",
+    "description": "Blackout curtain 140x250, 1 pc. Material: 100% polyester.",
+    "attributes": {
+      "care": "30°C gentle",
+      "shipping_weight_g": 1135
+    }
+  },
+  {
+    "id": "NL-1031",
+    "title": "Sheer curtain 2-pack 140x250",
+    "description": "Sheer curtain 2-pack 140x250. Material: 100% polyester.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1032",
+    "title": "Wool blanket 130x170",
+    "description": "Wool blanket 130x170. Material: 80% wool, 20% polyester.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1033",
+    "title": "Fleece throw 130x170",
+    "description": "Fleece throw 130x170. Material: 100% polyester.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1034",
+    "title": "Cushion cover 50x50, velvet",
+    "description": "Cushion cover 50x50, velvet. Material: 100% polyester.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1035",
+    "title": "Tablecloth 145x250, cotton",
+    "description": "Tablecloth 145x250, cotton. Material: 100% cotton.",
+    "attributes": {
+      "care": "40°C",
+      "shipping_weight_g": 605
+    }
+  },
+  {
+    "id": "NL-1036",
+    "title": "Rag rug 70x200",
+    "description": "Rag rug 70x200. Material: 100% cotton.",
+    "attributes": {
+      "care": "40°C"
+    }
+  },
+  {
+    "id": "NL-1037",
+    "title": "Plush toy bear 30 cm",
+    "description": "Plush toy bear 30 cm. Material: 100% polyester.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1038",
+    "title": "Foam mattress 80x200",
+    "description": "Foam mattress 80x200. Material: 85% polyurethane foam, 15% polyester.",
+    "attributes": {
+      "care": "30°C gentle"
+    }
+  },
+  {
+    "id": "NL-1039",
+    "title": "Work trousers, hi-vis, 52",
+    "description": "Work trousers, hi-vis, 52. Durable 50/50 poly-cotton blend.",
+    "attributes": {
+      "care": "40°C"
+    }
+  },
+  {
+    "id": "NL-1040",
+    "title": "Silk scarf 90x90",
+    "description": "Silk scarf 90x90. Material: 100% silk.",
+    "attributes": {
+      "care": "30°C gentle",
+      "shipping_weight_g": 140
+    }
+  }
+]

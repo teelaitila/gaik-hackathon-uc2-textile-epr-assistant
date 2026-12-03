@@ -1,0 +1,217 @@
+{
+  "record": {
+    "sku": "NL-1021",
+    "description": "Leather ankle boots, women, 38",
+    "fibre_composition_text": "75% leather, 25% rubber",
+    "fibre_composition_en": "75% leather, 25% rubber",
+    "net_weight_text": "490 g / shoe (size 38)",
+    "customs_code_text": "6403 91 18",
+    "country_of_origin": "Vietnam",
+    "durability_text": "Pilling ISO 12945-2: grade 4-5; 50 wash cycles passed",
+    "packaging_text": "paper cardboard 210 g, paper tissue 12 g",
+    "note": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer."
+  },
+  "trace": {
+    "summary": {
+      "verified": 10,
+      "check": 0,
+      "reworded": 0,
+      "unchecked": 0,
+      "total": 10,
+      "coverage": 1.0
+    },
+    "documents": [],
+    "sources": [
+      {
+        "field": "sku",
+        "value": "NL-1021",
+        "quote": "Article no. NL-1021",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          103,
+          122
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "description",
+        "value": "Leather ankle boots, women, 38",
+        "quote": "Leather ankle boots, women, 38",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          161,
+          191
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "fibre_composition_text",
+        "value": "75% leather, 25% rubber",
+        "quote": "75% leather, 25% rubber",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          210,
+          233
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "fibre_composition_en",
+        "value": "75% leather, 25% rubber",
+        "quote": "75% leather, 25% rubber",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          210,
+          233
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "net_weight_text",
+        "value": "490 g / shoe (size 38)",
+        "quote": "490 g / shoe (size 38)",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          245,
+          266
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "customs_code_text",
+        "value": "6403 91 18",
+        "quote": "HS code 6403 91 18",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          268,
+          286
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "country_of_origin",
+        "value": "Vietnam",
+        "quote": "Country of origin Vietnam",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          287,
+          312
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "durability_text",
+        "value": "Pilling ISO 12945-2: grade 4-5; 50 wash cycles passed",
+        "quote": "Pilling ISO 12945-2: grade 4-5; 50 wash cycles passed",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          357,
+          410
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "packaging_text",
+        "value": "paper cardboard 210 g, paper tissue 12 g",
+        "quote": "paper cardboard 210 g, paper tissue 12 g",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          421,
+          461
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "note",
+        "value": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer.",
+        "quote": "Values are typical; tolerance ±5%.",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          462,
+          494
+        ],
+        "occurrences": 1,
+        "record": 0
+      }
+    ]
+  }
+}

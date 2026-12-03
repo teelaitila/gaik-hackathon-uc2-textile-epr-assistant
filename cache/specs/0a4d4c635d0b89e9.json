@@ -1,0 +1,217 @@
+{
+  "record": {
+    "sku": "NL-1003",
+    "description": "Stretch T-shirt, women, S",
+    "fibre_composition_text": "95% cotton, 5% elastane",
+    "fibre_composition_en": "95% cotton, 5% elastane",
+    "net_weight_text": "0.142 kg",
+    "customs_code_text": "6109 10 00",
+    "country_of_origin": "Bangladesh",
+    "durability_text": "Pilling ISO 12945-2: grade 3-4; 25 wash cycles passed",
+    "packaging_text": "plastic LDPE 11 g, paper label 2 g",
+    "note": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer."
+  },
+  "trace": {
+    "summary": {
+      "verified": 10,
+      "check": 0,
+      "reworded": 0,
+      "unchecked": 0,
+      "total": 10,
+      "coverage": 1.0
+    },
+    "documents": [],
+    "sources": [
+      {
+        "field": "sku",
+        "value": "NL-1003",
+        "quote": "Article no. NL-1003",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          118,
+          137
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "description",
+        "value": "Stretch T-shirt, women, S",
+        "quote": "Stretch T-shirt, women, S",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          176,
+          201
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "fibre_composition_text",
+        "value": "95% cotton, 5% elastane",
+        "quote": "95% cotton, 5% elastane",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          220,
+          243
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "fibre_composition_en",
+        "value": "95% cotton, 5% elastane",
+        "quote": "95% cotton, 5% elastane",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          220,
+          243
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "net_weight_text",
+        "value": "0.142 kg",
+        "quote": "Net weight 0.142 kg",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          244,
+          263
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "customs_code_text",
+        "value": "6109 10 00",
+        "quote": "HS code 6109 10 00",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          264,
+          282
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "country_of_origin",
+        "value": "Bangladesh",
+        "quote": "Country of origin Bangladesh",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          283,
+          311
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "durability_text",
+        "value": "Pilling ISO 12945-2: grade 3-4; 25 wash cycles passed",
+        "quote": "Pilling ISO 12945-2: grade 3-4; 25 wash cycles passed",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          353,
+          406
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "packaging_text",
+        "value": "plastic LDPE 11 g, paper label 2 g",
+        "quote": "plastic LDPE 11 g, paper label 2 g",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          417,
+          451
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "note",
+        "value": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer.",
+        "quote": "Values are typical; tolerance ±5%.",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          452,
+          484
+        ],
+        "occurrences": 1,
+        "record": 0
+      }
+    ]
+  }
+}

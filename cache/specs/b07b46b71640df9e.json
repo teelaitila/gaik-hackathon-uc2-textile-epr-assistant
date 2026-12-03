@@ -1,0 +1,217 @@
+{
+  "record": {
+    "sku": "NL-1029",
+    "description": "Keittiöpyyhe 2 kpl, puolipellava",
+    "fibre_composition_text": "50% pellava, 50% puuvilla",
+    "fibre_composition_en": "50% linen, 50% cotton",
+    "net_weight_text": "280 g / 2 kpl pakkaus",
+    "customs_code_text": "6302 99 90",
+    "country_of_origin": "Finland",
+    "durability_text": "Pilling ISO 12945-2: grade 3-4; 25 wash cycles passed",
+    "packaging_text": "plastic LDPE 11 g, paper label 2 g",
+    "note": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer."
+  },
+  "trace": {
+    "summary": {
+      "verified": 9,
+      "check": 0,
+      "reworded": 1,
+      "unchecked": 0,
+      "total": 10,
+      "coverage": 1.0
+    },
+    "documents": [],
+    "sources": [
+      {
+        "field": "sku",
+        "value": "NL-1029",
+        "quote": "Tuotenumero NL-1029",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          87,
+          106
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "description",
+        "value": "Keittiöpyyhe 2 kpl, puolipellava",
+        "quote": "Kuvaus\nKeittiöpyyhe 2 kpl, puolipellava",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          133,
+          172
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "fibre_composition_text",
+        "value": "50% pellava, 50% puuvilla",
+        "quote": "Kuitukoostumus\n50% pellava, 50% puuvilla",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          173,
+          213
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "fibre_composition_en",
+        "value": "50% linen, 50% cotton",
+        "quote": "50% pellava, 50% puuvilla",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "mismatch",
+        "verdict": "reworded",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          188,
+          213
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "net_weight_text",
+        "value": "280 g / 2 kpl pakkaus",
+        "quote": "Nettopaino\n280 g / 2 kpl pakkaus",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          214,
+          246
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "customs_code_text",
+        "value": "6302 99 90",
+        "quote": "Tullinimike\n6302 99 90",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          247,
+          269
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "country_of_origin",
+        "value": "Finland",
+        "quote": "Alkuperämaa\nFinland",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          270,
+          289
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "durability_text",
+        "value": "Pilling ISO 12945-2: grade 3-4; 25 wash cycles passed",
+        "quote": "Kestävyystesti\nPilling ISO 12945-2: grade 3-4; 25 wash cycles passed",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          321,
+          389
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "packaging_text",
+        "value": "plastic LDPE 11 g, paper label 2 g",
+        "quote": "Pakkaus\nplastic LDPE 11 g, paper label 2 g",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          390,
+          432
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "note",
+        "value": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer.",
+        "quote": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer.",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          433,
+          524
+        ],
+        "occurrences": 1,
+        "record": 0
+      }
+    ]
+  }
+}

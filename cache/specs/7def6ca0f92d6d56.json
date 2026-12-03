@@ -1,0 +1,217 @@
+{
+  "record": {
+    "sku": "NL-1005",
+    "description": "Recycled polyester running shirt, L",
+    "fibre_composition_text": "100% polyester",
+    "fibre_composition_en": "100% polyester",
+    "net_weight_text": "0.121 kg",
+    "customs_code_text": "6109 90 20",
+    "country_of_origin": "China",
+    "durability_text": "Pilling ISO 12945-2: grade 3-4; 25 wash cycles passed",
+    "packaging_text": "plastic LDPE 11 g, paper label 2 g",
+    "note": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer."
+  },
+  "trace": {
+    "summary": {
+      "verified": 10,
+      "check": 0,
+      "reworded": 0,
+      "unchecked": 0,
+      "total": 10,
+      "coverage": 1.0
+    },
+    "documents": [],
+    "sources": [
+      {
+        "field": "sku",
+        "value": "NL-1005",
+        "quote": "Article no. NL-1005",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          119,
+          138
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "description",
+        "value": "Recycled polyester running shirt, L",
+        "quote": "Recycled polyester running shirt, L",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          177,
+          212
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "fibre_composition_text",
+        "value": "100% polyester",
+        "quote": "Fibre composition 100% polyester",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          213,
+          245
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "fibre_composition_en",
+        "value": "100% polyester",
+        "quote": "Fibre composition 100% polyester",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          213,
+          245
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "net_weight_text",
+        "value": "0.121 kg",
+        "quote": "Net weight 0.121 kg",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          246,
+          265
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "customs_code_text",
+        "value": "6109 90 20",
+        "quote": "HS code 6109 90 20",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          266,
+          284
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "country_of_origin",
+        "value": "China",
+        "quote": "Country of origin China",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          285,
+          308
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "durability_text",
+        "value": "Pilling ISO 12945-2: grade 3-4; 25 wash cycles passed",
+        "quote": "Pilling ISO 12945-2: grade 3-4; 25 wash cycles passed",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          353,
+          406
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "packaging_text",
+        "value": "plastic LDPE 11 g, paper label 2 g",
+        "quote": "plastic LDPE 11 g, paper label 2 g",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          417,
+          451
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "note",
+        "value": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer.",
+        "quote": "Values are typical; tolerance ±5%.",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          452,
+          484
+        ],
+        "occurrences": 1,
+        "record": 0
+      }
+    ]
+  }
+}

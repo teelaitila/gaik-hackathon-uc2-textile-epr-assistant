@@ -1,0 +1,198 @@
+{
+  "record": {
+    "sku": "NL-1015",
+    "description": "Children's fleece jacket, 122 cm",
+    "fibre_composition_text": "100% polyester",
+    "fibre_composition_en": "100% polyester",
+    "net_weight_text": null,
+    "customs_code_text": "6102 30 10",
+    "country_of_origin": "China",
+    "durability_text": "Pilling ISO 12945-2: grade 3-4; 25 wash cycles passed",
+    "packaging_text": "plastic LDPE 11 g, paper label 2 g",
+    "note": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer."
+  },
+  "trace": {
+    "summary": {
+      "verified": 9,
+      "check": 0,
+      "reworded": 0,
+      "unchecked": 0,
+      "total": 9,
+      "coverage": 1.0
+    },
+    "documents": [],
+    "sources": [
+      {
+        "field": "sku",
+        "value": "NL-1015",
+        "quote": "Article no.\nNL-1015",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          119,
+          138
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "description",
+        "value": "Children's fleece jacket, 122 cm",
+        "quote": "Description\nChildren's fleece jacket, 122 cm",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          165,
+          209
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "fibre_composition_text",
+        "value": "100% polyester",
+        "quote": "Fibre composition\n100% polyester",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          210,
+          242
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "fibre_composition_en",
+        "value": "100% polyester",
+        "quote": "Fibre composition\n100% polyester",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          210,
+          242
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "customs_code_text",
+        "value": "6102 30 10",
+        "quote": "HS code\n6102 30 10",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          256,
+          274
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "country_of_origin",
+        "value": "China",
+        "quote": "Country of origin\nChina",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          275,
+          298
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "durability_text",
+        "value": "Pilling ISO 12945-2: grade 3-4; 25 wash cycles passed",
+        "quote": "Durability test\nPilling ISO 12945-2: grade 3-4; 25 wash cycles passed",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          327,
+          396
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "packaging_text",
+        "value": "plastic LDPE 11 g, paper label 2 g",
+        "quote": "Packaging\nplastic LDPE 11 g, paper label 2 g",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          397,
+          441
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "note",
+        "value": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer.",
+        "quote": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer.",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          442,
+          533
+        ],
+        "occurrences": 1,
+        "record": 0
+      }
+    ]
+  }
+}

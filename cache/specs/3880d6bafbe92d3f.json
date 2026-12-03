@@ -1,0 +1,217 @@
+{
+  "record": {
+    "sku": "NL-1004",
+    "description": "Merino base layer top, M",
+    "fibre_composition_text": "100% vill",
+    "fibre_composition_en": "100% wool",
+    "net_weight_text": "196 g",
+    "customs_code_text": "6110 11 10",
+    "country_of_origin": "Estonia",
+    "durability_text": "Pilling ISO 12945-2: grade 4-5; 50 wash cycles passed",
+    "packaging_text": "plastic LDPE 11 g, paper label 2 g",
+    "note": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer."
+  },
+  "trace": {
+    "summary": {
+      "verified": 9,
+      "check": 0,
+      "reworded": 1,
+      "unchecked": 0,
+      "total": 10,
+      "coverage": 1.0
+    },
+    "documents": [],
+    "sources": [
+      {
+        "field": "sku",
+        "value": "NL-1004",
+        "quote": "Artikli nr\nNL-1004",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          95,
+          113
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "description",
+        "value": "Merino base layer top, M",
+        "quote": "Merino base layer top, M",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          150,
+          174
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "fibre_composition_text",
+        "value": "100% vill",
+        "quote": "Kiu koostis\n100% vill",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          175,
+          196
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "fibre_composition_en",
+        "value": "100% wool",
+        "quote": "Kiu koostis\n100% vill",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "mismatch",
+        "verdict": "reworded",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          175,
+          196
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "net_weight_text",
+        "value": "196 g",
+        "quote": "Netokaal\n196 g",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          197,
+          211
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "customs_code_text",
+        "value": "6110 11 10",
+        "quote": "Tollikood\n6110 11 10",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          212,
+          232
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "country_of_origin",
+        "value": "Estonia",
+        "quote": "Päritoluriik\nEstonia",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          233,
+          253
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "durability_text",
+        "value": "Pilling ISO 12945-2: grade 4-5; 50 wash cycles passed",
+        "quote": "Pilling ISO 12945-2: grade 4-5; 50 wash cycles passed",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          304,
+          357
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "packaging_text",
+        "value": "plastic LDPE 11 g, paper label 2 g",
+        "quote": "plastic LDPE 11 g, paper label 2 g",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          365,
+          399
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "note",
+        "value": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer.",
+        "quote": "Values are typical; tolerance ±5%. This document is generated for internal use by the buyer.",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          400,
+          491
+        ],
+        "occurrences": 1,
+        "record": 0
+      }
+    ]
+  }
+}

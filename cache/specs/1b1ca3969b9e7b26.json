@@ -1,0 +1,217 @@
+{
+  "record": {
+    "sku": "NL-1027",
+    "description": "Bath towel 70x140, terry",
+    "fibre_composition_text": "100% cotton",
+    "fibre_composition_en": "100% cotton",
+    "net_weight_text": "500 g/m² (70 x 140 cm, before hemming; finished weight not measured)",
+    "customs_code_text": "6302 60 00",
+    "country_of_origin": "Portugal",
+    "durability_text": "Pilling ISO 12945-2: grade 4-5; 50 wash cycles passed",
+    "packaging_text": "plastic LDPE 8 g, paper label 2 g",
+    "note": "Finished size 70 x 140 cm. Hem allowance ~2%. Values are typical; tolerance ±5%. This document is generated for internal use by the buyer."
+  },
+  "trace": {
+    "summary": {
+      "verified": 10,
+      "check": 0,
+      "reworded": 0,
+      "unchecked": 0,
+      "total": 10,
+      "coverage": 1.0
+    },
+    "documents": [],
+    "sources": [
+      {
+        "field": "sku",
+        "value": "NL-1027",
+        "quote": "Article no. NL-1027",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          110,
+          129
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "description",
+        "value": "Bath towel 70x140, terry",
+        "quote": "Description Bath towel 70x140, terry",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          156,
+          192
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "fibre_composition_text",
+        "value": "100% cotton",
+        "quote": "Fibre composition 100% cotton",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          193,
+          222
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "fibre_composition_en",
+        "value": "100% cotton",
+        "quote": "Fibre composition 100% cotton",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          193,
+          222
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "net_weight_text",
+        "value": "500 g/m² (70 x 140 cm, before hemming; finished weight not measured)",
+        "quote": "500 g/m² (70 x 140 cm, before hemming; finished weight not measured)",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          234,
+          301
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "customs_code_text",
+        "value": "6302 60 00",
+        "quote": "HS code 6302 60 00",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          303,
+          321
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "country_of_origin",
+        "value": "Portugal",
+        "quote": "Country of origin Portugal",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          322,
+          348
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "durability_text",
+        "value": "Pilling ISO 12945-2: grade 4-5; 50 wash cycles passed",
+        "quote": "Pilling ISO 12945-2: grade 4-5; 50 wash cycles passed",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          390,
+          443
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "packaging_text",
+        "value": "plastic LDPE 8 g, paper label 2 g",
+        "quote": "plastic LDPE 8 g, paper label 2 g",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          454,
+          487
+        ],
+        "occurrences": 1,
+        "record": 0
+      },
+      {
+        "field": "note",
+        "value": "Finished size 70 x 140 cm. Hem allowance ~2%. Values are typical; tolerance ±5%. This document is generated for internal use by the buyer.",
+        "quote": "Finished size 70 x 140 cm. Hem allowance ~2%.",
+        "document": 1,
+        "page": 1,
+        "cited_page": 1,
+        "status": "found",
+        "value_status": "match",
+        "verdict": "verified",
+        "rects": [],
+        "value_rects": [],
+        "span": [
+          493,
+          536
+        ],
+        "occurrences": 1,
+        "record": 0
+      }
+    ]
+  }
+}

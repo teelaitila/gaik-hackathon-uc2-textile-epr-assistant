@@ -1,0 +1,119 @@
+{
+  "FI": {
+    "country": "Finland",
+    "currency": "EUR",
+    "status": "FICTIONAL draft for hackathon use – real national rules are still being developed",
+    "valid_from": "2028-04-01",
+    "reporting_unit": "kg, calculated from net product weight per item x units placed on market",
+    "base_fee_eur_per_kg": {
+      "clothing": 0.32,
+      "footwear": 0.41,
+      "home_textile": 0.27
+    },
+    "material_modulation": [
+      {
+        "rule": "mono_material",
+        "condition": "single fibre >= 95%",
+        "factor": 0.9
+      },
+      {
+        "rule": "elastane_blend",
+        "condition": "elastane > 0% and < 5% in otherwise mono-material item",
+        "factor": 1.0
+      },
+      {
+        "rule": "synthetic_majority_blend",
+        "condition": "synthetic fibres (polyester, polyamide, acrylic, elastane) >= 50% AND item is not mono-material",
+        "factor": 1.15
+      },
+      {
+        "rule": "mixed_hard_to_recycle",
+        "condition": "3 or more materials each >= 10%",
+        "factor": 1.2
+      }
+    ],
+    "durability_modulation": {
+      "high": 0.85,
+      "standard": 1.0,
+      "low": 1.25
+    },
+    "durability_evidence": "High requires documented test (>= 50 wash cycles or pilling grade >= 4). Without document, use 'standard'.",
+    "minimum_fee_per_item_eur": 0.005,
+    "mattress_included": true,
+    "out_of_scope_examples": [
+      "leather accessories (CN 4203)",
+      "bags (CN 4202)",
+      "carpets and rugs (CN 57)",
+      "toys (CN 9503)"
+    ],
+    "in_scope_cn_chapters": [
+      "61",
+      "62",
+      "6301",
+      "6302",
+      "6303",
+      "6304",
+      "6401-6405",
+      "6505",
+      "9404 (mattresses)"
+    ],
+    "packaging_fees_eur_per_kg": {
+      "plastic_LDPE": 0.95,
+      "paper_cardboard": 0.11,
+      "paper_tissue": 0.11,
+      "paper_label": 0.11
+    }
+  },
+  "EE": {
+    "country": "Estonia",
+    "currency": "EUR",
+    "status": "FICTIONAL draft for hackathon use – real national rules are still being developed",
+    "valid_from": "2028-04-01",
+    "reporting_unit": "kg",
+    "base_fee_eur_per_kg": {
+      "clothing": 0.29,
+      "footwear": 0.36,
+      "home_textile": 0.25
+    },
+    "material_modulation": [
+      {
+        "rule": "mono_material",
+        "condition": "single fibre >= 95%",
+        "factor": 0.92
+      },
+      {
+        "rule": "synthetic_majority_blend",
+        "condition": "synthetic fibres >= 50% AND not mono-material",
+        "factor": 1.1
+      },
+      {
+        "rule": "mixed_hard_to_recycle",
+        "condition": "3 or more materials each >= 10%",
+        "factor": 1.25
+      }
+    ],
+    "durability_modulation": {
+      "high": 0.9,
+      "standard": 1.0,
+      "low": 1.2
+    },
+    "durability_evidence": "Same evidence rule as FI.",
+    "per_item_admin_fee_eur": 0.002,
+    "minimum_fee_per_item_eur": 0.0,
+    "mattress_included": false,
+    "out_of_scope_examples": [
+      "leather accessories",
+      "bags",
+      "carpets",
+      "toys",
+      "mattresses (not included in EE scheme)"
+    ],
+    "packaging_fees_eur_per_kg": {
+      "plastic_LDPE": 0.8,
+      "paper_cardboard": 0.09,
+      "paper_tissue": 0.09,
+      "paper_label": 0.09
+    }
+  },
+  "_rule_order": "1) base fee per kg x weight, 2) multiply by the FIRST matching material rule (check in order: mixed_hard_to_recycle, synthetic_majority_blend, mono_material; elastane_blend if none), 3) multiply by durability factor, 4) add per-item admin fee (EE), 5) apply minimum per item (FI). Round final per-item fee to 4 decimals, totals to 2."
+}
